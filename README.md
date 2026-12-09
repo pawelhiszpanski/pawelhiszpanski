@@ -1,7 +1,7 @@
 <div align="center">
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Pawe%C5%82+Hiszpa%C5%84ski+%F0%9F%91%8B;Computer+Science+Student+%40+Gda%C5%84sk+Tech;Systems+%26+Full-Stack+Software+Developer" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Pawe%C5%82+Hiszpa%C5%84ski+%F0%9F%91%8B;Computer+Science+Student+%40+Gda%C5%84sk+Tech" alt="Typing SVG" />
   </a>
 
   <p>
@@ -73,6 +73,5 @@ Computer Science student who likes understanding how software works under the ho
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pawelhiszpanski&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pawelhiszpanski&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://streak-stats.demolab.com?user=pawelhiszpanski&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
